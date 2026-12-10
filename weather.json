@@ -1,53 +1,53 @@
 {
   "place": "南芦屋浜",
-  "temp": 11,
-  "label": "晴れ",
-  "max": 16,
-  "min": 11,
+  "temp": 13,
+  "label": "小雨",
+  "max": 17,
+  "min": 12,
   "hours": [
     {
       "label": "今",
-      "temp": 11,
-      "cond": "晴れ",
+      "temp": 13,
+      "cond": "小雨",
       "rain": null
     },
     {
       "label": "6時",
-      "temp": 11,
-      "cond": "晴れ",
-      "rain": 0
+      "temp": 13,
+      "cond": "にわか雨",
+      "rain": 34
     },
     {
       "label": "9時",
-      "temp": 13,
+      "temp": 14,
       "cond": "晴れ",
-      "rain": 0
+      "rain": 11
     },
     {
       "label": "12時",
-      "temp": 15,
-      "cond": "晴れ",
-      "rain": 2
+      "temp": 17,
+      "cond": "にわか雨",
+      "rain": 12
     },
     {
       "label": "15時",
-      "temp": 16,
+      "temp": 15,
       "cond": "くもり",
-      "rain": 37
+      "rain": 17
     },
     {
       "label": "18時",
-      "temp": 14,
+      "temp": 13,
       "cond": "くもり",
-      "rain": 2
+      "rain": 20
     }
   ],
   "tomorrow": {
-    "temp": 9,
-    "cond": "晴れ",
-    "rain": 2,
-    "max": 16,
-    "min": 8
+    "temp": 12,
+    "cond": "くもり",
+    "rain": 18,
+    "max": 15,
+    "min": 9
   },
-  "updated_at": "2026-12-11T03:22:35.344591+09:00"
+  "updated_at": "2026-12-11T03:38:15.958589+09:00"
 }
