@@ -31,23 +31,23 @@
     },
     {
       "label": "6時",
-      "temp": 6,
+      "temp": 7,
       "cond": "晴れ",
       "rain": 0
     },
     {
       "label": "9時",
-      "temp": 8,
+      "temp": 9,
       "cond": "晴れ",
       "rain": 0
     }
   ],
   "tomorrow": {
-    "temp": 6,
+    "temp": 7,
     "cond": "晴れ",
     "rain": 0,
     "max": 14,
     "min": 6
   },
-  "updated_at": "2026-12-17T20:07:41.461277+09:00"
+  "updated_at": "2026-12-17T20:22:37.822227+09:00"
 }
