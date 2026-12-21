@@ -1,11 +1,11 @@
 {
   "plan": "Power",
   "model": "Muse Wonder",
-  "weekly_used_percent": 79,
-  "weekly_remaining_percent": 21,
+  "weekly_used_percent": 80,
+  "weekly_remaining_percent": 20,
   "weekly_reset": "2026-12-23T03:24:00+09:00",
   "weekly_reset_label": "12/23 3:24",
   "additional_used_percent": 1,
   "additional_tokens_left": "2.9B",
-  "updated_at": "2026-12-21T19:52:29.938571+09:00"
+  "updated_at": "2026-12-21T20:07:30.001085+09:00"
 }
