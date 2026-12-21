@@ -12,12 +12,6 @@
       "rain": null
     },
     {
-      "label": "0時",
-      "temp": 4,
-      "cond": "晴れ",
-      "rain": 8
-    },
-    {
       "label": "3時",
       "temp": 3,
       "cond": "晴れ",
@@ -40,14 +34,20 @@
       "temp": 11,
       "cond": "晴れ",
       "rain": 2
+    },
+    {
+      "label": "15時",
+      "temp": 12,
+      "cond": "晴れ",
+      "rain": 1
     }
   ],
   "tomorrow": {
-    "temp": 6,
-    "cond": "晴れ",
-    "rain": 11,
-    "max": 12,
-    "min": 3
+    "temp": 7,
+    "cond": "くもり",
+    "rain": 12,
+    "max": 14,
+    "min": 4
   },
-  "updated_at": "2026-12-21T23:52:40.855646+09:00"
+  "updated_at": "2026-12-22T00:07:41.442947+09:00"
 }
